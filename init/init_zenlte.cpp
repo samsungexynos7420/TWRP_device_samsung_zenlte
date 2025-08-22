@@ -61,36 +61,44 @@ void property_override_dual(char const system_prop[], char const vendor_prop[],
 void vendor_load_properties() {
     std::string bootloader = android::base::GetProperty("ro.bootloader", "");
 
-    if (bootloader.find("N920C") == 0) {
-    	property_override("ro.product.device", "nobleltejv");
-    } else if (bootloader.find("N920I") == 0) {
-    	property_override("ro.product.device", "nobleltedv");
-    } else if (bootloader.find("N920K") == 0) {
-    	property_override("ro.product.device", "nobleltektt");
-    } else if (bootloader.find("N920L") == 0) {
-    	property_override("ro.product.device", "nobleltelgt");
-    } else if (bootloader.find("N920S") == 0) {
-    	property_override("ro.product.device", "noblelteskt");
-    } else if (bootloader.find("N920W8") == 0) {
-    	property_override("ro.product.device", "nobleltebmc");
-    } else if (bootloader.find("N920T") == 0) {
-    	property_override("ro.product.device", "nobleltetmo");
-    } else if (bootloader.find("N920A") == 0) {
-    	property_override("ro.product.device", "noblelteatt");
-    } else if (bootloader.find("N9200") == 0) {
-    	property_override("ro.product.device", "nobleltechn");
-    } else if (bootloader.find("N9208") == 0) {
-    	property_override("ro.product.device", "nobleltezt");
-    } else if (bootloader.find("N920G") == 0) {
-    	property_override("ro.product.device", "nobleltedd");
-    } else if (bootloader.find("N920P") == 0) {
-    	property_override("ro.product.device", "nobleltespr");
-    } else if (bootloader.find("N920R4") == 0) {
-    	property_override("ro.product.device", "noblelteusc");
-    } else if (bootloader.find("N920R6") == 0) {
-    	property_override("ro.product.device", "nobleltelra");
-    } else if (bootloader.find("N920R7") == 0) {
-    	property_override("ro.product.device", "noblelteacg");
+    if (bootloader.find("G928F") == 0) {
+    	property_override("ro.product.device", "zenltexx");
+    } else if (bootloader.find("G928C") == 0) {
+    	property_override("ro.product.device", "zenltejv");
+    } else if (bootloader.find("G928I") == 0) {
+    	property_override("ro.product.device", "zenltedv");
+    } else if (bootloader.find("G928K") == 0) {
+    	property_override("ro.product.device", "zenltektt");
+    } else if (bootloader.find("G928L") == 0) {
+    	property_override("ro.product.device", "zenltelgt");
+    } else if (bootloader.find("G928S") == 0) {
+    	property_override("ro.product.device", "zenlteskt");
+    } else if (bootloader.find("G928W8") == 0) {
+    	property_override("ro.product.device", "zenltebmc");
+    } else if (bootloader.find("G928T") == 0) {
+    	property_override("ro.product.device", "zenltetmo");
+    } else if (bootloader.find("G928A") == 0) {
+    	property_override("ro.product.device", "zenlteatt");
+    } else if (bootloader.find("G9280") == 0) {
+    	property_override("ro.product.device", "zenltezc");
+    } else if (bootloader.find("G9288") == 0) {
+    	property_override("ro.product.device", "zenltezt");
+    } else if (bootloader.find("G928G") == 0) {
+    	property_override("ro.product.device", "zenltedd");
+    } else if (bootloader.find("G928P") == 0) {
+    	property_override("ro.product.device", "zenltespr");
+    } else if (bootloader.find("G928R4") == 0) {
+    	property_override("ro.product.device", "zenlteusc");
+    } else if (bootloader.find("G928R6") == 0) {
+    	property_override("ro.product.device", "zenltelra");
+    } else if (bootloader.find("G928R7") == 0) {
+    	property_override("ro.product.device", "zenlteacg");
+    } else if (bootloader.find("G9287C") == 0) {
+    	property_override("ro.product.device", "zenltedx");
+    } else if (bootloader.find("G928N0") == 0) {
+    	property_override("ro.product.device", "zenltekx");
+    } else if (bootloader.find("G9287") == 0) {
+    	property_override("ro.product.device", "zenltezh");
     }
     
 }

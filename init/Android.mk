@@ -22,7 +22,7 @@ LOCAL_MODULE_TAGS := optional
 LOCAL_C_INCLUDES := \
 	system/core/base/include \
 	system/core/init
-LOCAL_SRC_FILES := init_noblelte.cpp
-LOCAL_MODULE := libinit_noblelte
+LOCAL_SRC_FILES := init_zenlte.cpp
+LOCAL_MODULE := libinit_zenlte
 
 include $(BUILD_STATIC_LIBRARY)

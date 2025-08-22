@@ -5,7 +5,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base_telephony.mk)
 $(call inherit-product, vendor/omni/config/common.mk)
 
 ## Device identifier. This must come after all inclusions
-PRODUCT_DEVICE := noblelte
-PRODUCT_NAME := omni_noblelte
+PRODUCT_DEVICE := zenlte
+PRODUCT_NAME := omni_zenlte
 PRODUCT_BRAND := samsung
 PRODUCT_MANUFACTURER := samsung
