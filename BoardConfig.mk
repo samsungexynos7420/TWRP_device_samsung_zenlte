@@ -65,6 +65,10 @@ TW_EXCLUDE_TWRPAPP := true
 # exFAT drivers included in the kernel
 TW_NO_EXFAT_FUSE := true
 
+# Encryption support
+TW_INCLUDE_CRYPTO := true
+TW_INCLUDE_FBE := true
+
 # Asian region languages
 TW_EXTRA_LANGUAGES := true
 
